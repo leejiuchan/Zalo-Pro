@@ -1,0 +1,14 @@
+{
+  "name": "Zalo Pro",
+  "slug": "zalo-pro",
+  "version": "1.0.0",
+  "exe": "Zalo Pro.exe",
+  "kind": "egui",
+  "platforms": [
+    "windows"
+  ],
+  "developer": "Lê Hữu Lành",
+  "website": "https://leedock.net",
+  "leedock_dev": "ld-4e8de3bf0778a50d",
+  "made_with": "Lee App Toolkit"
+}

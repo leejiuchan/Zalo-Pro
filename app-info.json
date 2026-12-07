@@ -1,0 +1,14 @@
+{
+  "name": "Zalo Pro",
+  "description": "App Zalo đăng nhập nhiều tài khoản",
+  "version": "1.0.0",
+  "developer": "Lê Hữu Lành",
+  "email": "huelightmedia@gmail.com",
+  "website": "https://leedock.net",
+  "avatar": true,
+  "platforms": [
+    "windows"
+  ],
+  "identifier": "com.lehuulanh.zalopro",
+  "store_slug": ""
+}

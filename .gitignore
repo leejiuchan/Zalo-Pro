@@ -1,0 +1,14 @@
+build/
+target/
+node_modules/
+bin/
+obj/
+dist/
+.lee/
+.vs/
+*.leeproj
+store/
+.env
+*.jks
+*.keystore
+*.pfx
